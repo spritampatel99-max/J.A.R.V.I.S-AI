@@ -142,8 +142,8 @@ a confirm/cancel token exchange — never execute silently.
 ## ⚡ Quick Start
 
 ```bash
-git clone <your-repo-url>
-cd mark_project
+git clone https://github.com/spritampatel99-max/J.A.R.V.I.S-AI.git
+cd J.A.R.V.I.S-AI
 
 py -3.12 -m venv venv
 venv\Scripts\activate
@@ -154,7 +154,9 @@ python -m playwright install
 python main.py
 ```
 
-⚠️ Requires Python 3.11 or 3.12 — newer versions may lack prebuilt
+⚠️ Before the first run, add your AI provider keys to `config/api_keys.json` (git-ignored, never commit real keys - see `SETUP_OLLAMA_GROQ.md`).
+
+Requires Python 3.11 or 3.12 — newer versions may lack prebuilt
 wheels for some dependencies. See the various `SETUP_*.md` files for
 optional features (Ollama/Groq, offline Wikipedia, WhatsApp calling,
 full-control consent).
